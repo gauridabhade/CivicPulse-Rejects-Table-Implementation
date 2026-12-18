@@ -1,0 +1,25 @@
+customer_id,name,email,signup_date,amount
+1001,Asha Verma,asha.verma@example.com,2024-03-14,250.00
+1002,Rohan Mehta,rohan.mehta@example.com,2024-04-02,99.50
+1003,Priya Nair,priya.nair@example.com,2024-05-19,1200
+1004,Vikram Singh,vikram.singh@example,2024-06-01,75.25
+1005,,meera.iyer@example.com,2024-06-11,310.00
+1006,Karan Joshi,karan.joshi@example.com,2024-13-45,40.00
+1007,Sneha Kulkarni,sneha.k@example.com,2024-07-08,-15.00
+1008,Arjun Rao,arjun.rao@example.com,2024-07-21,abc
+1001,Asha Verma Duplicate,asha.dup@example.com,2024-08-02,10.00
+,Nikhil Shah,nikhil.shah@example.com,2024-08-15,60.00
+ABC12,Divya Pillai,divya.p@example.com,2024-08-30,20.00
+1011,Rahul Gupta,rahul.g@example.com,2024-09-05
+1012,Anita Desai,anita.d@example.com,2024-09-12,45.00,extra
+
+1013, Sunil Patil,sunil.p@example.com,2024-10-01,80.00
+1014,Lakshmi Reddy,lakshmi.r@example.com,2099-01-01,55.00
+1015,Manoj Kumar,manoj.k@example.com,2024-10-20,500.00
+1016,"Bose, Tanvi",tanvi.bose@example.com,2024-11-03,130.75
+1017,Farhan Sheikh,,2024-11-18,22.00
+1018,Isha Kapoor,isha.k@example.com,,18.00
+1019,Gaurav Jain,gaurav.j@example.com,2024-12-01,
+1020,"Unclosed Quote,oops@example.com,2024-12-05,12.00
+1021,Zoya Khan,zoya.k@example.com,2024-12-10,99.99
+1022,Dev Malhotra,dev.m@example.com,2024-12-18,0.00
